@@ -35,7 +35,38 @@ This Wiki serves as a comprehensive guide to `autoinstall.bat`, a script designe
 2. Navigate to the directory where `autoinstall.bat` is located.
 3. Right-click and run as administrator.
 
+
 ## Usage
+
+### General Use
+
+1. **Download the Script**: Clone the repository or download the `autoinstall.bat` file directly.
+2. **Run as Administrator**: Right-click on the `autoinstall.bat` file and choose "Run as administrator."
+3. **Choose 'General Use'**: This option installs the following software:
+    - Google Chrome: Web browser
+    - Discord: Communication platform
+    - Steam: Gaming platform
+    - Epic Games Launcher: Another gaming platform
+    - Battle.net: Online gaming platform
+    - Spotify: Music streaming service
+
+### Development
+
+1. **Download and Run**: Follow the same steps as for General Use.
+2. **Select 'Development'**: This option installs:
+    - All software from the "General Use" option
+    - VS Code: Source code editor
+    - Python: Programming language
+    - Node.js: JavaScript runtime
+    - Notepad++: Text and source code editor
+    - PuTTY: SSH and telnet client
+    - Docker Desktop: Containerization platform
+    - Postman: API testing tool
+    - MySQL Workbench: Database design & management
+    - Eclipse: IDE for Java
+    - IntelliJ IDEA: IDE for Java
+    - Android Studio: IDE for Android development
+
 
 ### General Use
 
